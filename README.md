@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Muhammad Faraz Khan 👋
 
-<!--
-**farazkhan-lab/farazkhan-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📱 Full-Stack & Mobile App Developer
 
-Here are some ideas to get you started:
+I specialize in building dynamic, modern, and high-performance cross-platform mobile and web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Skills
+
+- **Languages:** Dart, C++, Java, Python, HTML/CSS, JavaScript
+- **Frameworks & Libraries:** Flutter, React Native, Android Development
+- **Database & Backend:** Firebase, SQLite, REST APIs, SQL
+- **Tools & Platforms:** VS Code, Android Studio, Git & GitHub, LocalWP, CapCut
+
+---
+
+### 🚀 Projects & Specializations
+
+- 📱 **Mobile Applications:** Crafting responsive and smooth user interfaces with clean architecture.
+- 💻 **Software & Systems:** Experienced with core computer science concepts, assembly programming, and database systems.
+- 🎥 **Digital Content Creation:** Managing short-form video campaigns, media editing, and branding.
+
+---
+
+### 📊 GitHub Stats
+
+![Faraz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=farazkhan-lab&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=farazkhan-lab&layout=compact&theme=dark)
+
+---
+
+### 📫 Connect With Me
+
+- **GitHub:** [farazkhan-lab](https://github.com/farazkhan-lab)
