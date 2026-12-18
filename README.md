@@ -25,11 +25,11 @@ I specialize in building dynamic, modern, and high-performance cross-platform mo
 
 ### 📊 GitHub Stats
 
-![Faraz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=farazkhan-lab&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=farazkhan-lab&layout=compact&theme=dark)
+![Faraz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dev-FarazKhan&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-FarazKhan&layout=compact&theme=dark)
 
 ---
 
 ### 📫 Connect With Me
 
-- **GitHub:** [farazkhan-lab](https://github.com/farazkhan-lab)
+- **GitHub:** [Dev-FarazKhan](https://github.com/Dev-FarazKhan)
